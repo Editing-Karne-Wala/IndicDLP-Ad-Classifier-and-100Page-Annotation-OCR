@@ -19,10 +19,10 @@
 
 ## Included Component Repositories (Git Submodules)
 
-| Submodule Directory | Upstream Repository | Scope & Verified Outcomes |
-| :--- | :--- | :--- |
-| [`IndicDLP-Ad-Classifier/`](https://github.com/Editing-Karne-Wala/IndicDLP-Ad-Classifier) | [`Editing-Karne-Wala/IndicDLP-Ad-Classifier`](https://github.com/Editing-Karne-Wala/IndicDLP-Ad-Classifier) | **Primary Track:** `Hardened_Ad_Dataset` (`68,043` crops across `80/10/10` train/evaluation/test splits), `224x224` letterbox padding, `ResNet-18` (`85.01%` test accuracy, `0.9334` ROC-AUC, `-27.1%` editorial false positives vs. `Modified LeNet-5`), structural broadsheet gating across `30` unseen scans (`367` ads isolated, `2,247` news protected in `~4.85 s/page`). |
-| [`IndicDLP-100Page-Annotation-OCR/`](https://github.com/Editing-Karne-Wala/IndicDLP-100Page-Annotation-OCR) | [`Editing-Karne-Wala/IndicDLP-100Page-Annotation-OCR`](https://github.com/Editing-Karne-Wala/IndicDLP-100Page-Annotation-OCR) | **Supporting Track:** `100`-page January 1946 Label Studio pruning (`8,258` raw detections, `-2,508` ads removed, `5,750` clean boxes across 5 editorial classes) and hybrid Gemini Flash + EasyOCR Bangla pipeline (`5,707 / 5,750` = `99.25%` transcriptions). |
+| Submodule Directory | Component Role | Upstream Repository | Scope & Verified Outcomes |
+| :--- | :--- | :--- | :--- |
+| [`IndicDLP-Ad-Classifier/`](https://github.com/Editing-Karne-Wala/IndicDLP-Ad-Classifier) | **Major** | [`Editing-Karne-Wala/IndicDLP-Ad-Classifier`](https://github.com/Editing-Karne-Wala/IndicDLP-Ad-Classifier) | `Hardened_Ad_Dataset` (`68,043` crops across `80/10/10` train/evaluation/test splits), `224x224` letterbox padding, `ResNet-18` (`85.01%` test accuracy, `0.9334` ROC-AUC, `-27.1%` editorial false positives vs. `Modified LeNet-5`), structural broadsheet gating across `30` unseen scans (`367` ads isolated, `2,247` news protected in `~4.85 s/page`). |
+| [`IndicDLP-100Page-Annotation-OCR/`](https://github.com/Editing-Karne-Wala/IndicDLP-100Page-Annotation-OCR) | **Minor** | [`Editing-Karne-Wala/IndicDLP-100Page-Annotation-OCR`](https://github.com/Editing-Karne-Wala/IndicDLP-100Page-Annotation-OCR) | `100`-page January 1946 Label Studio pruning (`8,258` raw detections, `-2,508` ads removed, `5,750` clean boxes across 5 editorial classes) and hybrid Gemini Flash + EasyOCR Bangla pipeline (`5,707 / 5,750` = `99.25%` transcriptions). |
 
 ---
 

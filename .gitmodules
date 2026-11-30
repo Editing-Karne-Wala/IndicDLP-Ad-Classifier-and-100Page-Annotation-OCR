@@ -1,0 +1,6 @@
+[submodule "IndicDLP-Ad-Classifier"]
+	path = IndicDLP-Ad-Classifier
+	url = https://github.com/Editing-Karne-Wala/IndicDLP-Ad-Classifier.git
+[submodule "IndicDLP-100Page-Annotation-OCR"]
+	path = IndicDLP-100Page-Annotation-OCR
+	url = https://github.com/Editing-Karne-Wala/IndicDLP-100Page-Annotation-OCR.git
